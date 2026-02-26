@@ -1,3 +1,3 @@
 # thefold-api
 
-Initialized by TheFold
+Project initialized by TheFold.
